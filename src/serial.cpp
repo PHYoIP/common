@@ -10,7 +10,7 @@ copyright       GPL-3.0 - Copyright (c) 2026 Oliver Blaser
 #include <cstring>
 #include <string>
 
-#include "bits/types.h"
+#include "common/bits/types.h" // using this "bits" include in a source file is fine here: it is the same library/repo
 #include "common/serial.h"
 #include "util/macros.h"
 
