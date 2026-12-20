@@ -167,12 +167,12 @@ char* sockaddrtos(const void* sa, char* dst, size_t size)
 
         default:
         {
-            static_assert(SOCKADDRSTRLEN >= (AF_STRLEN + 11), "increase SOCKADDRSTRLEN");
+            static_assert(SOCKADDRSTRLEN >= (AF_STRLEN + 14), "increase SOCKADDRSTRLEN");
 
             char afStrBuffer[AF_STRLEN];
             const char* const afStr = aftos(af, afStrBuffer, sizeof(afStrBuffer));
 
-            strcpy(dst, "(sockaddr ");
+            strcpy(dst, "(sockaddr AF ");
             strcat(dst, afStr);
             strcat(dst, ")");
             r = dst;
